@@ -1,37 +1,66 @@
-Welcome to the ufpa-reconhecimento-face wiki!
+# Welcome to the ufpa-reconhecimento-face 
+#### Equipes (listar nome da equipe, nome de cada integrante, e GitHub Nick de cada):
 
-Equipes (listar nome da equipe, nome de cada integrante, e GitHub Nick de cada):
+***
+Equipe 1
 
-Lidia Rocha
-Jullyana Silva
-Lucas Mendes
-Victória Beatriz
-Rafael Dantas
+|Nome|Github Nick|
+|----|-----------|
+|Lidia Rocha|*nick here*|
+|Jullyana Silva||
+|Lucas Mendes||
+|Victória Beatriz||
+|Rafael Dantas||
 
-Daniel Berg
-Lucas Pacheco
-Elienai Soares
-Deivison Macone
+***
+Equipe 2
 
-Bruno Ricardo
-André Matheus
-Felipe Bastos
-Melder Rodrigues
+|Nome|Github Nick|
+|----|-----------|
+|Daniel Berg||
+|Lucas Pacheco||
+|Elienai Soares||
+|Deivison Marcone||
 
-Marcos Ferreira
-Marcela Botelho
-Felipo Costa
-Lucas Teles 
-Alfa Marine 
+***
+Equipe 3
 
-Girlian Gilda
-Herica Baiane
-Eduardo Lima
-Gabriel Baima
-Paulo Alberto
-Leonardo Ribeiro
+|Nome|Github nick|
+|----|-----------|
+|Bruno Ricardo||
+|André Matheus||
+|Felipe Bastos||
+|Melder Rodrigues||
 
-Jamelly Freitas Ferreira
-Derian Fernando
-Wagner Mattos
-Dilton Vilhena
+***
+Equipe 4
+
+|Nome|Github nick|
+|----|-----------|
+|Marcos Ferreira|merkkp|
+|Marcela Botelho|martchelab|
+|Felipe Costa||
+|Lucas Teles ||
+|Alfa Marine||
+
+***
+Equipe 5
+
+|Nome|Github nick|
+|-----|-----------|
+|Girlian Gildo||
+|Herica Baiane||
+|Eduardo Lima||
+|Gabriel Baima||
+|Paulo Alberto||
+|Leonardo Ribeiro||
+
+***
+Equipe 6
+
+|Nome|Github nick|
+|----|-----------|
+|Jamelly Freitas Ferreira||
+|Derian Fernando||
+|Wagner Mattos||
+|Dilton Vilhena||
