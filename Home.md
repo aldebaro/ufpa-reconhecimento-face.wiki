@@ -48,12 +48,14 @@ Equipe 5
 
 |Nome|Github nick|
 |-----|-----------|
+|Cleverson Nahum||
 |Girlian Gildo||
-|Herica Baiane||
+|Herica Raiane||
 |Eduardo Lima||
 |Gabriel Baima||
 |Paulo Alberto||
 |Leonardo Ribeiro||
+|Lucas Santiago||
 
 ***
 Equipe 6
