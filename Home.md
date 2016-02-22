@@ -51,7 +51,7 @@ Equipe 5
 |Cleverson Nahum|cleversonahum|
 |Girlian Gildo||
 |Herica Raiane||
-|Eduardo Lima||
+|Eduardo Lima|EduLima7|
 |Gabriel Baima||
 |Paulo Alberto|albertklik|
 |Leonardo Ribeiro||
