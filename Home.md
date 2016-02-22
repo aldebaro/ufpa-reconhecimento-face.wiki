@@ -30,7 +30,7 @@ Equipe 3
 |Bruno Ricardo||
 |André Matheus||
 |Felipe Bastos||
-|Melder Rodrigues||
+|Helder Rodrigues||
 
 ***
 Equipe 4
