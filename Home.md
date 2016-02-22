@@ -17,10 +17,10 @@ Equipe 2
 
 |Nome|Github Nick|
 |----|-----------|
-|Daniel Berg||
-|Lucas Pacheco||
+|Daniel Berg|masterberg|
+|Lucas Pacheco|lucassid|
 |Elienai Soares||
-|Deivison Marcone||
+|Deivison Marcone|deivisonmacone|
 
 ***
 Equipe 3
