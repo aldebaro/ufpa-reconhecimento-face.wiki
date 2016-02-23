@@ -40,8 +40,8 @@ Equipe 4
 |----|-----------|
 |Marcos Ferreira|merkkp|
 |Marcela Botelho|martchelab|
-|Felipe Costa||
-|Lucas Teles ||
+|Felipe Costa|felipepitoko|
+|Lucas Teles |Teles-comp|
 |Alfa Marine||
 
 ***
