@@ -17,6 +17,7 @@ Equipe 2
 
 |Nome|Github Nick|
 |----|-----------|
+|Antônio Lívio|antoniolivio|
 |Daniel Berg|masterberg|
 |Lucas Pacheco|lucassid|
 |Elienai Soares||
