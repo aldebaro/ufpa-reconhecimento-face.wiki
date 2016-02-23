@@ -52,7 +52,6 @@ Equipe 5
 |Girlian Gildo|girlian|
 |Herica Raiane||
 |Eduardo Lima|EduLima7|
-|Gabriel Baima||
 |Paulo Alberto|albertklik|
 |Leonardo Ribeiro||
 |Lucas Santiago||
