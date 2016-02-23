@@ -49,7 +49,7 @@ Equipe 5
 |Nome|Github nick|
 |-----|-----------|
 |Cleverson Nahum|cleversonahum|
-|Girlian Gildo||
+|Girlian Gildo|girlian|
 |Herica Raiane||
 |Eduardo Lima|EduLima7|
 |Gabriel Baima||
