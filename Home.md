@@ -28,7 +28,7 @@ Equipe 3
 
 |Nome|Github nick|
 |----|-----------|
-|Bruno Ricardo||
+|Bruno Ricardo|brunoricardojava|
 |André Matheus||
 |Felipe Bastos||
 |Helder Rodrigues||
