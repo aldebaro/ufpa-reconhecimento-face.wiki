@@ -31,7 +31,7 @@ Equipe 3
 |Bruno Ricardo|brunoricardojava|
 |André Matheus||
 |Felipe Bastos|felipebastosb|
-|Helder Rodrigues|helderanr|
+|Helder Rodrigues|Helderanr|
 
 ***
 Equipe 4
