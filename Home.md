@@ -32,6 +32,7 @@ Equipe 3
 |André Matheus||
 |Felipe Bastos|felipebastosb|
 |Helder Rodrigues|Helderanr|
+|Helder Matheus||
 
 ***
 Equipe 4
