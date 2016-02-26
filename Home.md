@@ -67,3 +67,8 @@ Equipe 6
 |Derian Fernando||
 |Wagner Mattos||
 |Dilton Vilhena||
+
+***
+Notas Aula dia 26-02-2016
+
+Lucas de Sousa Pacheco - EXC(porque ainda não dormi, desculpa)
