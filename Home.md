@@ -6,11 +6,11 @@ Equipe 1
 
 |Nome|Github Nick|
 |----|-----------|
-|Lidia Rocha|*nick here*|
-|Jullyana Silva||
+|Lidia Rocha|lidiaxp|
+|Jullyana Silva|jullyanans|
 |Lucas Mendes||
-|Victória Beatriz||
-|Rafael Dantas||
+|Victória Beatriz|HaganeMayumi|
+|Rafael Dantas|KazuoRenRD|
 
 ***
 Equipe 2
@@ -72,3 +72,4 @@ Equipe 6
 Notas Aula dia 26-02-2016
 
 Lucas de Sousa Pacheco - EXC(porque ainda não dormi, desculpa)
+Lidia Gianne Souza da Rocha - EXC
