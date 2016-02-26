@@ -71,7 +71,7 @@ Equipe 6
 ***
 Notas Aula dia 26-02-2016
 
-Lucas de Sousa Pacheco - EXC(porque ainda não dormi, desculpa)
+Lucas de Sousa Pacheco - EXC
 
 Lidia Gianne Souza da Rocha - EXC
 
