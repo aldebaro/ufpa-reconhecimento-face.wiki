@@ -74,3 +74,5 @@ Notas Aula dia 26-02-2016
 Lucas de Sousa Pacheco - EXC(porque ainda não dormi, desculpa)
 
 Lidia Gianne Souza da Rocha - EXC
+
+Marcos Paulo Ferreira da Silva - BOM
