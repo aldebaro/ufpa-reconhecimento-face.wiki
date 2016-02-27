@@ -56,7 +56,7 @@ Equipe 5
 |Eduardo Lima|EduLima7|
 |Paulo Alberto|albertklik|
 |Leonardo Ribeiro||
-|Lucas Santiago||lucasanfur13
+|Lucas Santiago|lucasanfur13|
 
 ***
 Equipe 6
