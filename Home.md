@@ -56,7 +56,7 @@ Equipe 5
 |Eduardo Lima|EduLima7|
 |Paulo Alberto|albertklik|
 |Leonardo Ribeiro||
-|Lucas Santiago||
+|Lucas Santiago||lucasanfur13
 
 ***
 Equipe 6
@@ -80,3 +80,5 @@ Marcos Paulo Ferreira da Silva - BOM
 Wagner Augusto Palheta de Mattos - BOM
 
 Elienai da Costa Soares - BOM
+
+Lucas Santiago Furtado - BOM
