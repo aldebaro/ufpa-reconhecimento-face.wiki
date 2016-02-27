@@ -20,7 +20,7 @@ Equipe 2
 |Lucas Pacheco|lucassid|
 |Antônio Lívio|marunga|
 |Daniel Berg|masterberg|
-|Elienai Soares||
+|Elienai Soares|NaySoares|
 |Deivison Marcone|deivisonmacone|
 
 ***
@@ -78,3 +78,5 @@ Lidia Gianne Souza da Rocha - EXC
 Marcos Paulo Ferreira da Silva - BOM
 
 Wagner Augusto Palheta de Mattos - BOM
+
+Elienai da Costa Soares - BOM
