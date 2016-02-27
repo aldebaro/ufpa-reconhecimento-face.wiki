@@ -65,7 +65,7 @@ Equipe 6
 |----|-----------|
 |Jamelly Freitas Ferreira||
 |Derian Fernando||
-|Wagner Mattos||
+|Wagner Mattos|Wagner-Mattos|
 |Dilton Vilhena||
 
 ***
@@ -76,3 +76,5 @@ Lucas de Sousa Pacheco - EXC
 Lidia Gianne Souza da Rocha - EXC
 
 Marcos Paulo Ferreira da Silva - BOM
+
+Wagner Augusto Palheta de Mattos - BOM
