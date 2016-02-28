@@ -64,7 +64,7 @@ Equipe 6
 |Nome|Github nick|
 |----|-----------|
 |Jamelly Freitas Ferreira||
-|Derian Fernando||D3F3R4L|
+|Derian Fernando|D3F3R4L|
 |Wagner Mattos|Wagner-Mattos|
 |Dilton Vilhena||
 
