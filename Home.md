@@ -86,3 +86,5 @@ Lucas Santiago Furtado - BOM
 Jamelly Freitas Ferreira - BOM
 
 Derian Fernando Alves de Alencar - EXC
+
+Victória Beatriz Silva Barros - BOM
