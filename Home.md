@@ -64,7 +64,7 @@ Equipe 6
 |Nome|Github nick|
 |----|-----------|
 |Jamelly Freitas Ferreira||
-|Derian Fernando||
+|Derian Fernando||D3F3R4L|
 |Wagner Mattos|Wagner-Mattos|
 |Dilton Vilhena||
 
@@ -84,3 +84,5 @@ Elienai da Costa Soares - BOM
 Lucas Santiago Furtado - BOM
 
 Jamelly Freitas Ferreira - BOM
+
+Derian Fernando Alves de Alencar - EXC
