@@ -96,3 +96,5 @@ Felipe Henrique Bastos e Bastos - EXC
 Paulo Alberto Nogueira Figueiro - EXC
 
 Leonardo Ribeiro Alves Ferreira - BOM
+
+Marcela Jatene Cavalcante Botelho - BOM
