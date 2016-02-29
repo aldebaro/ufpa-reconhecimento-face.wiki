@@ -98,3 +98,5 @@ Paulo Alberto Nogueira Figueiro - EXC
 Leonardo Ribeiro Alves Ferreira - BOM
 
 Marcela Jatene Cavalcante Botelho - BOM
+
+Cleverson Veloso Nahum - BOM
