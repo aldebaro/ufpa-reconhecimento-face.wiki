@@ -94,3 +94,5 @@ Rafael Dantas  Pimenta  da Silva - BOM
 Felipe Henrique Bastos e Bastos - EXC
 
 Paulo Alberto Nogueira Figueiro - EXC
+
+Leonardo Ribeiro Alves Ferreira - BOM
