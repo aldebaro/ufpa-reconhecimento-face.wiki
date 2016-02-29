@@ -90,3 +90,5 @@ Derian Fernando Alves de Alencar - EXC
 Victória Beatriz Silva Barros - BOM
 
 Rafael Dantas  Pimenta  da Silva - BOM
+
+Felipe Henrique Bastos e Bastos - EXC
