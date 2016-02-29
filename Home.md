@@ -55,7 +55,7 @@ Equipe 5
 |Herica Raiane||
 |Eduardo Lima|EduLima7|
 |Paulo Alberto|albertklik|
-|Leonardo Ribeiro||
+|Leonardo Ribeiro|LeonFerreirax|
 |Lucas Santiago|lucasanfur13|
 
 ***
