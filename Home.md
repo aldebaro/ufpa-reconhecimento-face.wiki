@@ -102,3 +102,5 @@ Marcela Jatene Cavalcante Botelho - BOM
 Cleverson Veloso Nahum - BOM
 
 Dilton Vilhena Brandão - BOM
+
+Jullyana Nascimento Silva - EXC
