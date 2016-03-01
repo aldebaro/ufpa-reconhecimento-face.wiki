@@ -43,7 +43,7 @@ Equipe 4
 |Marcela Botelho|martchelab|
 |Felipe Costa|felipepitoko|
 |Lucas Teles |Teles-comp|
-|Alfa Marine||
+|Alfa Marine|alfa-m|
 
 ***
 Equipe 5
