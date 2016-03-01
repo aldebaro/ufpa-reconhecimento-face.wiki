@@ -106,3 +106,5 @@ Dilton Vilhena Brandão - BOM
 Jullyana Nascimento Silva - EXC
 
 Eduardo Gabriel Lima da Silva - BOM
+
+Bruno Ricardo Scherer - BOM
