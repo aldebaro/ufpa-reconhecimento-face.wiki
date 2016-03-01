@@ -104,3 +104,5 @@ Cleverson Veloso Nahum - BOM
 Dilton Vilhena Brandão - BOM
 
 Jullyana Nascimento Silva - EXC
+
+Eduardo Gabriel Lima da Silva - BOM
