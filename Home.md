@@ -29,7 +29,7 @@ Equipe 3
 |Nome|Github nick|
 |----|-----------|
 |Bruno Ricardo|brunoricardojava|
-|André Matheus||
+|André Matheus|andremalves|
 |Felipe Bastos|felipebastosb|
 |Helder Rodrigues|Helderanr|
 |Helder Matheus|matteomts|
@@ -110,3 +110,5 @@ Eduardo Gabriel Lima da Silva - BOM
 Bruno Ricardo Scherer - BOM
 
 Deivison Marcone Ramos de Leão - EXC
+
+André Matheus Monteiro Alves - BOM
