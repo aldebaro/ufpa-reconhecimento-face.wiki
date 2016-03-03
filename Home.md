@@ -108,3 +108,5 @@ Jullyana Nascimento Silva - EXC
 Eduardo Gabriel Lima da Silva - BOM
 
 Bruno Ricardo Scherer - BOM
+
+Deivison Marcone Ramos de Leão - EXC
