@@ -114,3 +114,5 @@ Deivison Marcone Ramos de Leão - EXC
 André Matheus Monteiro Alves - BOM
 
 Felipe Sousa da Costa - BOM
+
+Lucas da Silva Mendes - BOM
