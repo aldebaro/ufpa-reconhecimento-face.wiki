@@ -8,7 +8,7 @@ Equipe 1
 |----|-----------|
 |Lidia Rocha|lidiaxp|
 |Jullyana Silva|jullyanans|
-|Lucas Mendes||JustAnotherRegularLucas|
+|Lucas Mendes|JustAnotherRegularLucas|
 |Victória Beatriz|HaganeMayumi|
 |Rafael Dantas|KazuoRenRD|
 
